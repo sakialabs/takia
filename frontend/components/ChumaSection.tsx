@@ -116,7 +116,7 @@ export function ChumaSection() {
               animate={isInView ? { opacity: 1 } : { opacity: 0 }}
               transition={{ delay: 0.3 }}
             >
-              <span className="font-semibold text-[var(--brown)]">Chuma means "food"</span> in Sudanese slang.
+              <span className="font-semibold text-[var(--brown)]">Chuma means &quot;food&quot;</span> in Sudanese slang.
               <br />
               Chuma is the quiet intelligence in the kitchen.
             </motion.p>

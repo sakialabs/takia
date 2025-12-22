@@ -69,7 +69,7 @@ export default function SignInPage() {
                 </RetroButton>
 
                 <div className="text-center text-sm text-[var(--text-secondary)]">
-                  <p>Don't have an account? <a href="/sign-up" className="text-[var(--accent-primary)] hover:underline">Sign up</a></p>
+                  <p>Don&apos;t have an account? <a href="/sign-up" className="text-[var(--accent-primary)] hover:underline">Sign up</a></p>
                   <p className="mt-2"><a href="/forgot-password" className="text-[var(--accent-primary)] hover:underline">Forgot password?</a></p>
                 </div>
               </div>

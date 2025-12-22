@@ -34,7 +34,7 @@ export default function PartnerPage() {
                 Partner with Takia
               </h1>
               <p className="text-xl text-[var(--text-secondary)] max-w-2xl mx-auto">
-                Turn your surplus food into meals. No branding pressure. No publicity stunts. Just food doing what it's meant to do.
+                Turn your surplus food into meals. No branding pressure. No publicity stunts. Just food doing what it&apos;s meant to do.
               </p>
             </div>
 
@@ -85,7 +85,7 @@ export default function PartnerPage() {
 
                   <div>
                     <h3 className="font-semibold text-[var(--text-secondary)] mb-3 flex items-center gap-2">
-                      <span>✗</span> You Don't Get:
+                      <span>✗</span> You Don&apos;t Get:
                     </h3>
                     <ul className="space-y-2 text-[var(--text-secondary)] text-sm">
                       <li className="flex items-start gap-2">

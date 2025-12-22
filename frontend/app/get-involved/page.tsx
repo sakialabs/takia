@@ -62,7 +62,7 @@ export default function GetInvolvedPage() {
                 Get Involved
               </h1>
               <p className="text-xl text-[var(--text-secondary)] max-w-2xl mx-auto">
-                Join the movement. Whether you have time, resources, or skills, there's a place for you in Takia.
+                Join the movement. Whether you have time, resources, or skills, there&apos;s a place for you in Takia.
               </p>
             </div>
 
@@ -167,7 +167,7 @@ export default function GetInvolvedPage() {
                 Still Have Questions? 💬
               </h2>
               <p className="text-[var(--text-secondary)] mb-6">
-                We're here to help. Reach out and let's talk about how you can get involved.
+                We&apos;re here to help. Reach out and let&apos;s talk about how you can get involved.
               </p>
               <RetroButton href="/#contact" variant="primary" className="px-8">
                 Contact Us

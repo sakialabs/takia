@@ -42,7 +42,7 @@ export default function VolunteerPage() {
             <div className="space-y-8">
               <div className="card">
                 <h2 className="text-3xl font-serif font-semibold text-[var(--brown)] mb-6">
-                  What You'll Do 🥣
+                  What You&apos;ll Do 🥣
                 </h2>
                 <div className="space-y-4 text-[var(--text-secondary)] leading-relaxed">
                   <div className="flex items-start gap-3">

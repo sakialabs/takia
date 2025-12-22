@@ -123,10 +123,10 @@ export function ContactSection() {
             whileHover={{ scale: 1.02 }}
             transition={{ duration: 0.3 }}
           >
-            Let's Connect 🤝
+            Let&apos;s Connect 🤝
           </motion.h2>
           <p className="text-lg text-[var(--text-secondary)] max-w-2xl mx-auto">
-            Questions? Ideas? Want to help? We'd love to hear from you. Every conversation starts with care.
+            Questions? Ideas? Want to help? We&apos;d love to hear from you. Every conversation starts with care.
           </p>
         </motion.div>
 
@@ -185,7 +185,7 @@ export function ContactSection() {
             <strong>Building something together?</strong>
           </motion.p>
           <p className="text-[var(--text-secondary)] mb-6">
-            Whether you're a kitchen, volunteer, partner, or builder, we're here to support you. Let's make care infrastructure that works for everyone.
+            Whether you&apos;re a kitchen, volunteer, partner, or builder, we&apos;re here to support you. Let&apos;s make care infrastructure that works for everyone.
           </p>
           <motion.div
             className="flex flex-wrap justify-center gap-3"

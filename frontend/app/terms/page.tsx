@@ -97,7 +97,7 @@ export default function TermsPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span>✓</span>
-                    <span>You can export your data. It's yours, not ours.</span>
+                    <span>You can export your data. It&apos;s yours, not ours.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span>✓</span>
@@ -108,20 +108,20 @@ export default function TermsPage() {
 
               <div className="card">
                 <h2 className="text-3xl font-serif font-semibold text-[var(--brown)] mb-6">
-                  What We Don't Do
+                  What We Don&apos;t Do
                 </h2>
                 <ul className="space-y-3 text-[var(--text-secondary)]">
                   <li className="flex items-start gap-2">
                     <span>🚫</span>
-                    <span><strong>No data extraction:</strong> We don't sell your data. Ever. To anyone.</span>
+                    <span><strong>No data extraction:</strong> We don&apos;t sell your data. Ever. To anyone.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span>🚫</span>
-                    <span><strong>No surveillance:</strong> We don't track you across the web or build profiles.</span>
+                    <span><strong>No surveillance:</strong> We don&apos;t track you across the web or build profiles.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span>🚫</span>
-                    <span><strong>No ranking:</strong> We don't score people by worthiness or need.</span>
+                    <span><strong>No ranking:</strong> We don&apos;t score people by worthiness or need.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span>🚫</span>
@@ -166,13 +166,13 @@ export default function TermsPage() {
                 </h2>
                 <div className="space-y-4 text-[var(--text-secondary)] text-sm">
                   <p>
-                    Takia is provided "as is" for community use. We work hard to keep it safe and reliable, but we can't guarantee perfection, especially in crisis zones.
+                    Takia is provided &quot;as is&quot; for community use. We work hard to keep it safe and reliable, but we can&apos;t guarantee perfection, especially in crisis zones.
                   </p>
                   <p>
                     Food safety is the responsibility of kitchens and volunteers. We provide coordination tools, not food safety certification.
                   </p>
                   <p>
-                    In crisis zones, use your judgment. If something feels unsafe, don't do it. Human safety always comes first.
+                    In crisis zones, use your judgment. If something feels unsafe, don&apos;t do it. Human safety always comes first.
                   </p>
                 </div>
               </div>
@@ -197,7 +197,7 @@ export default function TermsPage() {
                     Questions? 💚
                   </h2>
                   <p className="text-[var(--text-secondary)] mb-4">
-                    These terms should be clear. If they're not, that's our fault, not yours.
+                    These terms should be clear. If they&apos;re not, that&apos;s our fault, not yours.
                   </p>
                   <p className="text-[var(--text-secondary)]">
                     Contact us at <a href="mailto:hello@takia.org" className="text-[var(--accent-primary)] hover:underline">hello@takia.org</a>

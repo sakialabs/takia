@@ -46,7 +46,7 @@ export default function PrivacyPage() {
                 </h2>
                 <div className="space-y-4 text-[var(--text-secondary)] leading-relaxed">
                   <p>
-                    Privacy is not a feature. It's a foundation. Takia is built on the principle that people deserve dignity, and dignity requires privacy.
+                    Privacy is not a feature. It&apos;s a foundation. Takia is built on the principle that people deserve dignity, and dignity requires privacy.
                   </p>
                   <p className="text-[var(--accent-primary)] font-medium">
                     We collect the minimum data needed to coordinate care. Nothing more.
@@ -93,7 +93,7 @@ export default function PrivacyPage() {
 
               <div className="card">
                 <h2 className="text-3xl font-serif font-semibold text-[var(--brown)] mb-6">
-                  What We Don't Collect
+                  What We Don&apos;t Collect
                 </h2>
                 <ul className="space-y-3 text-[var(--text-secondary)]">
                   <li className="flex items-start gap-2">
@@ -106,11 +106,11 @@ export default function PrivacyPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span>🚫</span>
-                    <span><strong>Browsing history:</strong> We don't track what you do outside Takia.</span>
+                    <span><strong>Browsing history:</strong> We don&apos;t track what you do outside Takia.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span>🚫</span>
-                    <span><strong>Social graphs:</strong> We don't map relationships or connections.</span>
+                    <span><strong>Social graphs:</strong> We don&apos;t map relationships or connections.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span>🚫</span>
@@ -134,7 +134,7 @@ export default function PrivacyPage() {
                   </div>
                   <div>
                     <h3 className="font-semibold text-[var(--text-primary)] mb-2">Improvement:</h3>
-                    <p className="text-sm">Understand what works. Fix what doesn't. Always anonymized, never individual.</p>
+                    <p className="text-sm">Understand what works. Fix what doesn&apos;t. Always anonymized, never individual.</p>
                   </div>
                   <p className="text-[var(--accent-primary)] font-medium pt-4">
                     We never sell data. We never share it with advertisers. We never use it for profit.
@@ -153,7 +153,7 @@ export default function PrivacyPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span>🗄️</span>
-                    <span><strong>Minimal retention:</strong> We delete data when it's no longer needed.</span>
+                    <span><strong>Minimal retention:</strong> We delete data when it&apos;s no longer needed.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span>🛡️</span>
@@ -204,10 +204,10 @@ export default function PrivacyPage() {
                 </h2>
                 <div className="space-y-4 text-[var(--text-secondary)]">
                   <p>
-                    We use minimal third-party services. Only what's necessary for infrastructure (hosting, email). Never for tracking or ads.
+                    We use minimal third-party services. Only what&apos;s necessary for infrastructure (hosting, email). Never for tracking or ads.
                   </p>
                   <p>
-                    Any third party we use must meet our privacy standards. If they don't, we find alternatives.
+                    Any third party we use must meet our privacy standards. If they don&apos;t, we find alternatives.
                   </p>
                 </div>
               </div>

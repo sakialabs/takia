@@ -28,28 +28,6 @@ export function Hero() {
     },
   };
 
-  const buttonVariants = {
-    rest: { scale: 1, y: 0 },
-    hover: {
-      scale: 1.03,
-      y: -2,
-      transition: {
-        type: "spring",
-        stiffness: 400,
-        damping: 17,
-      },
-    },
-    tap: {
-      scale: 0.97,
-      y: 2,
-      transition: {
-        type: "spring",
-        stiffness: 400,
-        damping: 17,
-      },
-    },
-  };
-
   return (
     <section className="py-20 px-4 relative overflow-hidden">
       {/* Global floating foods */}

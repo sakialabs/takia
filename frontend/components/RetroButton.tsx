@@ -61,7 +61,7 @@ export function RetroButton({
   const combinedClasses = `${baseClasses} ${variantClasses[variant]} ${className}`;
 
   const motionProps = {
-    ref: buttonRef as any,
+    ref: buttonRef as React.RefObject<HTMLAnchorElement> & React.RefObject<HTMLButtonElement>,
     className: combinedClasses,
     onClick: handleClick,
     whileHover: { 
