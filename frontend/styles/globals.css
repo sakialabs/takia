@@ -1,0 +1,183 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light mode colors - warmer, retro-inspired */
+    --bg-primary: #F5EFE6;      /* wheat */
+    --bg-secondary: #E6D6C9;    /* clay */
+    --bg-card: #FFFEF9;         /* warm white */
+    --text-primary: #2B1E16;
+    --text-secondary: #5C4A3F;
+    --text-disabled: #9B8A80;
+    --accent-primary: #6B7F5B;  /* olive */
+    --accent-secondary: #C97A44; /* spice */
+    --border: #E6D6C9;
+    --brown: #4A3428;
+    --shadow-warm: rgba(75, 52, 40, 0.08);
+    --shadow-warm-md: rgba(75, 52, 40, 0.12);
+    --shadow-warm-lg: rgba(75, 52, 40, 0.16);
+  }
+
+  .dark {
+    /* Dark mode colors - maintaining warmth */
+    --bg-primary: #2B1E16;
+    --bg-secondary: #3A2E24;
+    --bg-card: #4A3428;
+    --text-primary: #F5EFE6;
+    --text-secondary: #E6D6C9;
+    --text-disabled: #9B8A80;
+    --accent-primary: #8FA77A;  /* lighter olive */
+    --accent-secondary: #D4935F; /* lighter spice */
+    --border: #5C4A3F;
+    --brown: #F5EFE6;
+    --shadow-warm: rgba(0, 0, 0, 0.2);
+    --shadow-warm-md: rgba(0, 0, 0, 0.3);
+    --shadow-warm-lg: rgba(0, 0, 0, 0.4);
+  }
+
+  * {
+    @apply border-[var(--border)];
+  }
+
+  body {
+    @apply bg-[var(--bg-primary)] text-[var(--text-primary)] transition-colors duration-300;
+    /* Subtle paper texture with grain */
+    background-image: 
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E"),
+      repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 2px,
+        rgba(75, 52, 40, 0.008) 2px,
+        rgba(75, 52, 40, 0.008) 4px
+      );
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-[var(--brown)];
+    letter-spacing: 0.01em;
+    line-height: 1.3;
+  }
+
+  p {
+    line-height: 1.7;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-[var(--bg-card)] rounded-lg p-6 border border-[var(--border)] transition-all duration-300;
+    box-shadow: 
+      0 1px 2px rgba(75, 52, 40, 0.04),
+      0 2px 4px rgba(75, 52, 40, 0.04);
+    /* Subtle texture overlay */
+    background-image: 
+      repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 2px,
+        rgba(75, 52, 40, 0.008) 2px,
+        rgba(75, 52, 40, 0.008) 4px
+      );
+    /* GPU acceleration for smooth animations */
+    will-change: transform;
+    transform: translateZ(0);
+  }
+
+  .card:hover {
+    box-shadow: 
+      0 2px 4px rgba(75, 52, 40, 0.06),
+      0 4px 8px rgba(75, 52, 40, 0.06);
+    transform: translateY(-2px) translateZ(0);
+  }
+
+  .btn {
+    @apply px-4 py-2 rounded-lg font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2;
+    will-change: transform;
+    transform: translateZ(0);
+  }
+
+  .btn:active {
+    transform: translateY(2px) scale(0.97) translateZ(0);
+    box-shadow: 
+      0 1px 2px rgba(75, 52, 40, 0.08),
+      inset 0 1px 2px rgba(75, 52, 40, 0.1);
+  }
+
+  .btn-primary {
+    @apply bg-[var(--accent-primary)] text-white hover:opacity-90 focus:ring-[var(--accent-primary)];
+    box-shadow: 0 2px 4px rgba(75, 52, 40, 0.12);
+  }
+
+  .btn-primary:hover {
+    box-shadow: 0 3px 6px rgba(75, 52, 40, 0.16);
+  }
+
+  .btn-secondary {
+    @apply bg-[var(--bg-secondary)] text-[var(--text-primary)] hover:bg-[var(--border)] focus:ring-[var(--border)];
+    box-shadow: 0 2px 4px rgba(75, 52, 40, 0.08);
+  }
+
+  .btn-secondary:hover {
+    box-shadow: 0 3px 6px rgba(75, 52, 40, 0.12);
+  }
+
+  .input {
+    @apply w-full px-4 py-2 rounded-lg bg-[var(--bg-secondary)] border border-[var(--border)] text-[var(--text-primary)] placeholder:text-[var(--text-disabled)] focus:outline-none focus:ring-2 focus:ring-[var(--accent-primary)] transition-all duration-200;
+  }
+
+  /* Retro-style link underline */
+  .link-retro {
+    position: relative;
+    text-decoration: none;
+  }
+
+  .link-retro::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--accent-primary);
+    transition: width 0.3s ease-out;
+  }
+
+  .link-retro:hover::after {
+    width: 100%;
+  }
+}
+
+/* Smooth transitions for theme changes */
+* {
+  transition-property: background-color, border-color, color, fill, stroke;
+  transition-timing-function: ease-out;
+  transition-duration: 200ms;
+}
+
+/* Accessibility improvements */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Focus visible for keyboard navigation */
+*:focus-visible {
+  @apply outline-2 outline-offset-2 outline-[var(--accent-primary)];
+}
+
+/* Retro cursor effects */
+button, a, [role="button"] {
+  cursor: pointer;
+}
+
+button:active, a:active, [role="button"]:active {
+  transform: scale(0.98);
+}
